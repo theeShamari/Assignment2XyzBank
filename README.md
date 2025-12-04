@@ -1,18 +1,37 @@
- # XYZ-Bank-Account-
-Kyle Whitby, ID: 2401010579 
-Part: 
-**Worked on the base Account class
-Added the credit, debit, and balance-handling logic
-Helped verify that the initial balance validation followed instructions**
+/*********************
+    SECTION 1 — BASE CLASS (Done by: Kyle Whitby - 2401010579)
 
-Oneil Mullings, ID: 2301011592
-Part: 
-**Implemented the SavingsAccount derived class
-Added the interestRate attribute and CalculateInterest() method
-Helped test the interest calculation in the main program**
+    ✔ Account class
+       - Manages balance
+       - Supports deposits and withdrawals
 
-Shamari Blackwood, ID: 2401010523
-Part: 
-**Implemented the ChequingAccount class
-Added the transaction fee logic and debit override
-Wrote the test cases demonstrating fee deduction and failed withdrawals**
+   BASE CLASS: Account
+   - Stores the balance
+   - Allows deposits and withdrawals
+   - Acts as the parent class for Savings and Chequing accounts
+================================================================*/
+
+/*********************
+    SECTION 2 — DERIVED CLASSES (Done by: Oneil Mullings - 2301011592)
+        ✔ SavingsAccount class
+       - Adds interest calculation
+
+    ✔ ChequingAccount class
+       - Adds transaction fee logic
+       - Overrides withdraw function
+
+*********************/
+
+/*********************
+    SECTION 3 — MAIN PROGRAM (Done by: Shamari Blackwood - 2401010523)
+
+    ✔ Creating objects for Savings and Chequing accounts
+    ✔ Demonstrating deposit, withdraw, and interest
+    ✔ Testing withdrawal success and failure
+    ✔ Displaying final balances
+
+
+   MAIN PROGRAM
+   - Demonstrates use of SavingsAccount and ChequingAccount
+   - Shows inheritance and overriding in action
+*********************/
